@@ -1,0 +1,31 @@
+{
+  "name": "@claude-skills/alloy-modeling",
+  "version": "1.0.0",
+  "description": "Alloy formal modeling skill for Claude Code",
+  "main": "scripts/execute_alloy.js",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/execute_alloy.js examples/test.als",
+    "install-skill": "npm install"
+  },
+  "keywords": [
+    "alloy",
+    "formal-methods",
+    "modeling",
+    "verification",
+    "claude-skill"
+  ],
+  "author": "Brock Wilcox",
+  "license": "MIT",
+  "dependencies": {
+    "alloy-lang": "^1.0.0"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/awwaiid/alloy-agent-skill"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

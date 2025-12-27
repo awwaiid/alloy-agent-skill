@@ -1,0 +1,44 @@
+# Node modules
+node_modules/
+alloy-modeling/node_modules/
+
+# npm
+package-lock.json
+alloy-modeling/package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test output
+test-results/
+coverage/
+*.test.js
+*.spec.js
+
+# Build artifacts
+dist/
+build/
+*.log
+
+# Alloy execution results
+*.xml
+results.json
+instances.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
